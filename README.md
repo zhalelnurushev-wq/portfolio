@@ -22,6 +22,8 @@ BITIG Orkhon
 
 An original digital typeface inspired by ancient Turkic inscriptions and stone-carving geometry, featuring Latin and Cyrillic characters, including Kazakh language support.
 
+**Status:** A public GitHub repository for BITIG Orkhon is planned and will be available soon.
+
 Server Monitoring
 
 Infrastructure monitoring and diagnostics focused on server health, storage reliability, and automated reporting.
